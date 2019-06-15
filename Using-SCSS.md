@@ -8,8 +8,7 @@ As part of this prototype template, SCSS compilation has been added to the `webp
 
 Your `.scss` file should be located under `/src/styles/application/` and be named `index.scss`.
 
-> If you want to change them file name, be sure to also do so in the configuration listing below.
-
+> If you want to change the file name, be sure to make the same change in the configuration references listed below.
 
 1. Update the `entry` configuration to include the base `.scss` file.
 
