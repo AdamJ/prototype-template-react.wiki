@@ -51,6 +51,16 @@ Your `.scss` file should be located under `/src/styles/application/` and be name
     <link rel="stylesheet" href="/index.css">
     ````
 
+4. Additionally, you will also need to update the `tsconfig.json` file under `/src/`.
+
+    ```json
+    "paths": {
+      "@sass/*": [
+        "src/styles/application/*"
+      ]
+    },
+    ```
+
 ***
 
 ## References
